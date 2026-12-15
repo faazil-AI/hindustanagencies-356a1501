@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Catalog logos and banners resolve through the checked-in asset pointers using their catalog slot paths, keeping CDN URLs in the asset manifests.
